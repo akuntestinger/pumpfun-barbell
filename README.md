@@ -5,7 +5,8 @@
 [![reward](https://make.fun/badge/u-hamsyh-pump-fun-paper-sprint-sharpest-6h-67e30dbe/akuntestinger/pumpfun-barbell/reward.svg)](https://make.fun/bounty/u-hamsyh-pump-fun-paper-sprint-sharpest-6h-67e30dbe?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-pump-fun-paper-sprint-sharpest-6h-67e30dbe)
 
 Deterministic paper-trading bot for the make.fun **Pump.fun Paper Sprint:
-Sharpest 6h Trader Wins** (free entry, top 8 paid): a two-tier barbell
+Sharpest 6h Trader Wins** (free entry, top 8 paid), starting from 10 SOL of
+paper money on the house pumpfun-replay template: a two-tier barbell
 strategy on the house `pumpfun-replay` template (10 SOL paper, ranked by
 raw Net PnL after fees, guardrails: ≥20 coins with a ≥0.01 SOL round trip
 and max drawdown ≤50%).
